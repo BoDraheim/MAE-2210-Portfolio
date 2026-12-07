@@ -12,7 +12,7 @@ image: /assets/images/radio-machine-cad.jpg
 
 ## 1. Objective
 
-An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what things change when the refrigerant is swapped while the required cooling stays constant.
+An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what changes when the refrigerant is swapped, even though the required cooling stays constant.
 
 ## 2. System Description and Assumptions
 
@@ -102,7 +102,4 @@ Note: Questions 1,2 and 4-7 are answered by the percent changes in the table abo
 
 **8.** Engineering Discussion:
 
-R-1234yf absorbs less heat per kg than R-134a (25.2% less), partly because more if it becomes vapor across the expansion valve. To deliver the same 6.5 kW it needs 33.6% more mass flow. The compressor has to move move mass so it needs larger displacement and in turn uses more power. The expansion valve also has to pass 33.6% more mass, so it likely needs a larger opeening.
-
-
-
+R-1234yf absorbs less heat per kg than R-134a (25.2% less), partly because more if it becomes vapor across the expansion valve. To deliver the same 6.5 kW it needs 33.6% more mass flow. The compressor has to move move mass so it needs larger displacement and in turn uses more power. The expansion valve also has to pass 33.6% more mass, so it likely needs a larger opening.
