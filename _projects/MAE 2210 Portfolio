@@ -10,12 +10,9 @@ image: /assets/images/radio-machine-cad.jpg
 
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 ## 1. Objective
 
-An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what changes when the refrigerant is swapped, even though the required cooling stays constant.
+An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what things change when the refrigerant is swapped while the required cooling stays constant.
 
 ## 2. System Description and Assumptions
 
