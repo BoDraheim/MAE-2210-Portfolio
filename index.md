@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am studying mechanical engineering with a minor in robotics. I enjoy applying the bases of mechanical engineering concepts to biology and the human body. I am looking for internships regarding anything in connection to mechanical engineering to better my skills and develop as an engineering student.
