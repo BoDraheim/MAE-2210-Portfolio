@@ -12,7 +12,7 @@ image: /assets/images/radio-machine-cad.jpg
 
 ## 1. Objective
 
-An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what changes when the refrigerant is swapped, even though the required cooling stays constant.
+An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what changes when the refrigerant is swapped even though the required cooling stays constant.
 
 ## 2. System Description and Assumptions
 
@@ -75,7 +75,15 @@ Using the equation efficiency = h2s-h1/h2-h1... h2 = 395.94kJ/kg
 
 
 **Thermodynamic State Table:**
-![Thermo State Table]({{ "/assets/images/Thermo PP State Table.png" | relative_url }})
+### R-1234yf State Properties
+
+| State | Phase | P (bar abs.) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|:---:|:---|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
+| 2s | Two-phase mixture | 13.02 | 50 | 388.59 | 1.5987 | — |
+| 2 | Superheated vapor | 13.02 | — | 395.94 | — | — |
+| 3 | Saturated liquid | 13.02 | 50 | 269.85 | — | — |
+| 4 | Mixture (x = 0.396) | 3.73 | 5 | 269.85 | — | — |
 
 ## Part C: Calculate R-1234yf system performance
 
@@ -95,7 +103,21 @@ Compressor inlet volumetric flow rate = mass flow rate * v = **11.66 m^3/hr**
 
 R-1234yf vs R-134a result comarisons:
 
-![Thermo Comparison Table]({{ "/assets/images/Thermo PP Chart.png" | relative_url }})
+### Refrigerant Performance Comparison
+
+| Quantity | R-134a | R-1234yf | Percent Change |
+|:---|---:|---:|---:|
+| Evaporator pressure (bar abs.) | 3.626 | 3.730 | +2.87% |
+| Condenser pressure (bar abs.) | 13.189 | 13.020 | -1.28% |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.18% |
+| Mass flow rate (kg/s) | 0.05031 | 0.06724 | +33.65% |
+| Discharge enthalpy (kJ/kg) | 286.22 | 395.94 | — |
+| Compressor power (kW) | 1.790 | 1.978 | +10.52% |
+| Cooling COP | 3.630 | 3.286 | -9.48% |
+| Condenser heat rejection (kW) | 8.290 | 8.478 | +2.27% |
+| Inlet volume flow (m³/h) | 10.190 | 11.667 | +14.49% |
+| Compressor pressure ratio | 3.640 | 3.491 | -4.10% |
+| Relative compressor displacement | 1.000 | 1.145 | +14.49% |
 
 Note: Questions 1,2 and 4-7 are answered by the percent changes in the table above.
 **3.** Compressor displacement: Compressor inlet volume flow is V1 = ηvVdN. Since speed and volumetric efficiency are the same for both refrigerants, they cancel and Vd,yf/Vd,134a=V1,yf/V1=1.144. This means there's a 14.4% increase required to maintain the same cooling capacity.
