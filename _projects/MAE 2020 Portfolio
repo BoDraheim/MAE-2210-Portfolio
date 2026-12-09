@@ -11,29 +11,48 @@ image: /assets/images/bridgepic.jpg
 
 ## 1. Objective
 
-An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what changes when the refrigerant is swapped even though the required cooling stays constant.
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a
+narrow gorge. The bridge must support pedestrians safely while minimizing the amount of
+material used in its construction.
+You have been hired to develop a suitable truss design.
+You are responsible for:
+1.  Proposing a suitable truss configuration.
+2.  Selecting appropriate material, cross-sectional geometry and dimensions of each
+member.
+3.  Verifying that the structure meets the required factor of safety.
+4.  Minimizing the total weight of the structure while satisfying all design requirements.
+There is no single correct truss design. Your objective is to develop and justify an efficient
+engineering solution.
 
-## 2. System Description and Assumptions
+## 2. Design Requirements
 
-The system is a conventional vapor-compression refrigeration cycle with processes: compressor (1-2), condenser (2-3), expansion valve (3-4), evaporator (4-1).
+Your proposed truss must satisfy the following specifications.
+Parameter Design specification
 
-The design requirements are as follows:
+| Parameter | Design specification |
+| --- | --- |
+| Bridge span | 12 m |
+| Truss height | 2.0–3.0 m |
+| Bridge width | 2.0 m |
+| Maximum vertical load | 30 kN |
+| Minimum factor of safety | 2.0 |
+| Maximum allowable vertical deflection | 25 mm |
+| Support conditions | Pin and roller |
+| Structural configuration | Planar, pin-jointed truss |
 
-**Evaporator cooling capacity:** 6.50 kW
+Loading conditions
 
-**Evaporator saturation temperature:** 5°C
-
-**Condenser saturation temperature:** 50°C
-
-**Compressor inlet superheat:** 0 K
-
-**Condenser outlet subcooling:** 0 K
-
-**Compressor isentropic efficiency:** 0.75
-
-**Expansion valve:** Isenthalpic
-
-Assumptions: Steady state, negligible kinetic and potential energy changes, negligible pressure losses in heat exchangers.
+• The bridge must support a uniformly distributed pedestrian load equivalent to a 30
+kN total vertical load.
+• The loading must be transferred symmetrically to the two longitudinal trusses.
+• Include the self-weight of the truss members in your final design verification.
+In addition your design must be:
+• Rigid.
+• Constructed from straight members connected by idealized pin joints.
+• Symmetrical about the centerline of the bridge.
+** For the truss deflection analysis, you can use an approach we haven’t seen in class
+called the unit-load method (or virtual work method). Search for “unit-load method for
+truss deflection” to have a full description of the method.
 
 ## Part A: Operating Pressures
 
