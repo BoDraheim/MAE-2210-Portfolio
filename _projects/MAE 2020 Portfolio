@@ -54,5 +54,19 @@ In addition your design must be:
     • Constructed from straight members connected by idealized pin joints.
     • Symmetrical about the centerline of the bridge.
 
-## 3. My Design
+## 3. My Design and Analysis
 
+![Warren truss bridge design]({{ '/assets/images/bridge1.jpg' | relative_url }})
+![Warren truss bridge design]({{ '/assets/images/bridge2.jpg' | relative_url }})
+![Warren truss bridge design]({{ '/assets/images/bridge3.jpg' | relative_url }})
+![Warren truss bridge design]({{ '/assets/images/bridge4.jpg' | relative_url }})
+![Warren truss bridge design]({{ '/assets/images/bridge5.jpg' | relative_url }})
+![Warren truss bridge design]({{ '/assets/images/bridge6.jpg' | relative_url }})
+
+
+
+## 4. Sources and AI Usage
+
+For my souce of Aluminum data- igot it from https://www.durbinmetals.co.uk/ in the secton for 6061-T6 Aluminum.
+
+For AI usage, I only used it for formatting on GITHUB. In order to get the table I have early on in my project, I copy and pasted the table from the assignment document and said "Format this so it appears as a table in GitHub". I then copy and pasted that information into the beginning of this document. The other work that appears is mine.
