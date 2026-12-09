@@ -1,0 +1,199 @@
+---
+layout: project
+title: MAE 2020 Bridge Portfolio Project
+description: Design of a pedestrian bridge
+technologies:
+  - Statics
+featured: true
+image: /assets/images/bridgepic.jpg
+
+---
+
+## 1. Objective
+
+An automobile's air conditioning system designed for R-134a is being redesigned for R-1234yf. The redesigned system has the same evaporator cooling capacity while operating at the same evaporator temperature. The purpose of this project is to determine what changes when the refrigerant is swapped even though the required cooling stays constant.
+
+## 2. System Description and Assumptions
+
+The system is a conventional vapor-compression refrigeration cycle with processes: compressor (1-2), condenser (2-3), expansion valve (3-4), evaporator (4-1).
+
+The design requirements are as follows:
+
+**Evaporator cooling capacity:** 6.50 kW
+
+**Evaporator saturation temperature:** 5°C
+
+**Condenser saturation temperature:** 50°C
+
+**Compressor inlet superheat:** 0 K
+
+**Condenser outlet subcooling:** 0 K
+
+**Compressor isentropic efficiency:** 0.75
+
+**Expansion valve:** Isenthalpic
+
+Assumptions: Steady state, negligible kinetic and potential energy changes, negligible pressure losses in heat exchangers.
+
+## Part A: Operating Pressures
+
+Both heat exchangers operate on the saturation dome. Each pressure is the saturation pressure at its operating temperature.
+
+**Evaporator Pressure:** P1 = Psat(5°C) = 3.73 bar (from saturated-temperature table)
+
+**Condenser Pressure:** P2 = Psat(50°C) = 13.02 bar (from saturated-temperature table)
+
+**Pressure ratio:** r = P2/P1 = 13.02/3.73 = 3.49
+
+**Comparison:** R-134a r = 3.64 so R-1234yf is about 4.1% lower.
+
+## Part B: Thermodynamic States
+
+**State 1:** Saturated vapor at 5°C (read from saturated table)
+
+h1 = 366.52 kJ/kg, s1 = 1.5987 kJ/(kg·K), v1 = 0.0482 m³/kg
+
+**State 3:** Saturated liquid at 50°C
+
+h3 = 269.85 kJ/kg
+
+**State 4:** Expansion valve outlet
+
+Since the expansion valve is isenthalpic:
+
+h4 = h3 = 269.85 kJ/kg
+
+From the saturated-temperature table at 5°C:
+
+- hf = 206.51 kJ/kg
+- hg = 366.52 kJ/kg
+
+Interpolate between the saturated liquid and vapor
+enthalpies to determine the quality:
+
+x4 = (h4 - hf)/(hg - hf)
+
+x4 = (269.85 - 206.51)/(366.52 - 206.51)
+
+x4 = 63.34/160.01
+
+**x4 = 0.396**
+
+Therefore, state 4 is a saturated liquid-vapor mixture
+with approximately 39.6% vapor by mass.
+
+**State 2s:** Isentropic compressor outlet
+
+s2s = s1 = 1.5987 kJ/(kg·K)
+
+P2s = P2 = 13.02 bar
+
+From the saturated-temperature table at 50°C:
+
+- sf = 1.2312 kJ/(kg·K)
+- sg = 1.6092 kJ/(kg·K)
+- hf = 269.85 kJ/kg
+- hg = 391.98 kJ/kg
+
+Since s2s is between sf and sg, state 2s is a
+saturated liquid-vapor mixture.
+
+First, interpolate to determine the quality:
+
+x2s = (s2s - sf)/(sg - sf)
+
+x2s = (1.5987 - 1.2312)/(1.6092 - 1.2312)
+
+x2s = 0.3675/0.3780
+
+**x2s = 0.9722**
+
+Use the quality to interpolate between the saturated
+liquid and vapor enthalpies:
+
+h2s = hf + x2s(hg - hf)
+
+h2s = 269.85 + (0.9722)(391.98 - 269.85)
+
+h2s = 269.85 + (0.9722)(122.13)
+
+**h2s = 388.59 kJ/kg**
+
+**State 2:** Actual compressor outlet
+
+Using the compressor isentropic efficiency equation:
+
+ηc = (h2s - h1)/(h2 - h1)
+
+Rearranging:
+
+h2 = h1 + (h2s - h1)/ηc
+
+h2 = 366.52 + (388.59 - 366.52)/0.75
+
+h2 = 366.52 + 22.07/0.75
+
+**h2 = 395.94 kJ/kg**
+
+Since h2 is greater than hg = 391.98 kJ/kg at
+the condenser pressure, state 2 is superheated vapor.
+
+**Thermodynamic State Table:**
+
+### R-1234yf State Properties
+
+| State | Phase | P (bar abs.) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|:---:|:---|---:|---:|---:|---:|---:|
+| 1 | Saturated vapor | 3.73 | 5 | 366.52 | 1.5987 | 0.0482 |
+| 2s | Two-phase mixture | 13.02 | 50 | 388.59 | 1.5987 | — |
+| 2 | Superheated vapor | 13.02 | — | 395.94 | — | — |
+| 3 | Saturated liquid | 13.02 | 50 | 269.85 | — | — |
+| 4 | Mixture (x = 0.396) | 3.73 | 5 | 269.85 | — | — |
+
+## Part C: Calculate R-1234yf system performance
+
+Refrigeration effect: qe = h1 - h4 = **96.67 kJ/kg**
+
+Mass flow rate: m = Qe/qe = 6.5/96.67 = **0.0672 kg/s**
+
+Compressor power = mass flow rate(h2 - h1) = **1.978 kW**
+
+Cooling COP = Qe/Wc = **3.286**
+
+Condenser heat rejection rate = Qe + Wc = **8.478 kW**
+
+Compressor inlet volumetric flow rate = mass flow rate * v = **11.66 m³/hr**
+
+## Part D: Comparison
+
+R-1234yf vs R-134a result comparisons:
+
+### Refrigerant Performance Comparison
+
+| Quantity | R-134a | R-1234yf | Percent Change |
+|:---|---:|---:|---:|
+| Evaporator pressure (bar abs.) | 3.626 | 3.730 | +2.87% |
+| Condenser pressure (bar abs.) | 13.189 | 13.020 | -1.28% |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 | -25.18% |
+| Mass flow rate (kg/s) | 0.05031 | 0.06724 | +33.65% |
+| Discharge enthalpy (kJ/kg) | 286.22 | 395.94 | — |
+| Compressor power (kW) | 1.790 | 1.978 | +10.52% |
+| Cooling COP | 3.630 | 3.286 | -9.48% |
+| Condenser heat rejection (kW) | 8.290 | 8.478 | +2.27% |
+| Inlet volume flow (m³/h) | 10.190 | 11.667 | +14.49% |
+| Compressor pressure ratio | 3.640 | 3.491 | -4.10% |
+| Relative compressor displacement | 1.000 | 1.145 | +14.49% |
+
+Note: Questions 1, 2 and 4-7 are answered by the percent changes in the table above.
+
+**3. Compressor displacement:**
+
+Compressor inlet volume flow is V1 = ηvVdN. Since speed and volumetric efficiency are the same for both refrigerants, they cancel.
+
+Vd,yf/Vd,134a = V1,yf/V1,134a = 11.667/10.190 = 1.145
+
+This means there is approximately a 14.49% increase required to maintain the same cooling capacity.
+
+**8. Engineering Discussion:**
+
+R-1234yf absorbs less heat per kg than R-134a (25.2% less), partly because more of it becomes vapor across the expansion valve. To deliver the same 6.5 kW it needs 33.6% more mass flow. The compressor has to move more mass, so it needs larger displacement and in turn uses more power. The expansion valve also has to pass 33.6% more mass, so it likely needs a larger opening.
